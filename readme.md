@@ -31,11 +31,11 @@
 
 **最近赞了...**
 
-<ul><li><a href=https://github.com/casdoor/casdoor>casdoor/casdoor</a><span> An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD</span></li><li><a href=https://github.com/libracoder/kiri>libracoder/kiri</a><span> Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.</span></li><li><a href=https://github.com/Innei/Shiro>Innei/Shiro</a><span> 📜 A minimalist personal website embodying the purity of paper and freshness of snow.</span></li><li><a href=https://github.com/SuperTurtleDev/gbl_root_canoe>SuperTurtleDev/gbl_root_canoe</a><span> No TrickyStore on Canoe</span></li><li><a href=https://github.com/Enginex0/TEESimulator-RS>Enginex0/TEESimulator-RS</a><span> Software simulation for Android hardware-backed key pairs with key attestation | https://t.me/superpowers9</span></li></ul>
+<ul><li><a href=https://github.com/casdoor/casdoor>casdoor/casdoor</a><span> An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD</span></li><li><a href=https://github.com/libracoder/kiri>libracoder/kiri</a><span> Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</span></li><li><a href=https://github.com/Innei/Shiro>Innei/Shiro</a><span> 📜 A minimalist personal website embodying the purity of paper and freshness of snow.</span></li><li><a href=https://github.com/SuperTurtleDev/gbl_root_canoe>SuperTurtleDev/gbl_root_canoe</a><span> No TrickyStore on Canoe</span></li><li><a href=https://github.com/Enginex0/TEESimulator-RS>Enginex0/TEESimulator-RS</a><span> Software simulation for Android hardware-backed key pairs with key attestation | https://t.me/superpowers9</span></li></ul>
 
 **曾经看了...**
 
-<ul><li><a href=https://github.com/eeg1412/wikimoeNodeJSBlog>eeg1412/wikimoeNodeJSBlog</a><span> 猛男自用博客系统，基于nodejs，mongodb，nuxt4</span></li><li><a href=https://github.com/torvalds/linux>torvalds/linux</a><span> Linux kernel source tree</span></li><li><a href=https://github.com/RSSNext/Folo>RSSNext/Folo</a><span> 🧡 Folo is the AI RSS Reader</span></li><li><a href=https://github.com/micolore/note>micolore/note</a><span> It might be useful for you</span></li><li><a href=https://github.com/kube-rs/kube>kube-rs/kube</a><span> Rust Kubernetes client and controller runtime</span></li></ul>
+<ul><li><a href=https://github.com/VictoriaMetrics/VictoriaMetrics>VictoriaMetrics/VictoriaMetrics</a><span> VictoriaMetrics: fast, cost-effective monitoring solution and time series database</span></li><li><a href=https://github.com/MeowDump/Integrity-Box>MeowDump/Integrity-Box</a><span> A toolkit for managing Play Integrity & System Environment</span></li><li><a href=https://github.com/kube-rs/controller-rs>kube-rs/controller-rs</a><span> A kubernetes reference controller with actix-web</span></li><li><a href=https://github.com/micolore/note>micolore/note</a><span> It might be useful for you</span></li><li><a href=https://github.com/JingMatrix/TEESimulator>JingMatrix/TEESimulator</a><span> Software simulation for Android hardware-backed key pairs with key attestation</span></li></ul>
 
 **你能找到我吗**
 
@@ -47,4 +47,4 @@ Thanks , [Innei](https://github.com/Innei)
 ------------
 
 <p align=center><strong>可爱</strong></p>
-<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！<br>刷新于：12/11/26, 10:36 PM<br>下一次刷新：12/12/26, 10:36 PM</p>
+<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！<br>刷新于：12/12/26, 10:26 PM<br>下一次刷新：12/13/26, 10:26 PM</p>
