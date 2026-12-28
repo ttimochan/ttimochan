@@ -27,7 +27,7 @@
 
 **最近写了...**
 
-<ul><li><span>10/25/26 - <a href=https://www.timochan.cn/notes/50>舍得</a></span></li><li><span>9/25/26 - <a href=https://www.timochan.cn/notes/49>AI时代，我们如何与AI同行（二）</a></span></li><li><span>9/21/26 - <a href=https://www.timochan.cn/notes/48>AI时代，我们如何与AI同行</a></span></li><li><span>8/20/26 - <a href=https://www.timochan.cn/notes/47>对国产数据库的一期一会</a></span></li><li><span>4/5/26 - <a href=https://www.timochan.cn/notes/46>两年三站：腾讯云、百度，以及我的 PostgreSQL 之路</a></span></li></ul>
+<ul><li><span>12/27/26 - <a href=https://www.timochan.cn/notes/51>让 AI 给我的 2026 写一封信</a></span></li><li><span>10/25/26 - <a href=https://www.timochan.cn/notes/50>舍得</a></span></li><li><span>9/25/26 - <a href=https://www.timochan.cn/notes/49>AI时代，我们如何与AI同行（二）</a></span></li><li><span>9/21/26 - <a href=https://www.timochan.cn/notes/48>AI时代，我们如何与AI同行</a></span></li><li><span>8/20/26 - <a href=https://www.timochan.cn/notes/47>对国产数据库的一期一会</a></span></li></ul>
 
 **最近赞了...**
 
@@ -35,7 +35,7 @@
 
 **曾经看了...**
 
-<ul><li><a href=https://github.com/google/google-authenticator-libpam>google/google-authenticator-libpam</a><span> Google Authenticator PAM module</span></li><li><a href=https://github.com/JingMatrix/TEESimulator>JingMatrix/TEESimulator</a><span> Software simulation for Android hardware-backed key pairs with key attestation</span></li><li><a href=https://github.com/chaseSpace/k8s-tutorial-cn>chaseSpace/k8s-tutorial-cn</a><span> The most(might be) detailed Kubernetes tutorials in Chinese. 全网（可能）最详细的Kubernetes中文教程。</span></li><li><a href=https://github.com/eeg1412/wikimoeNodeJSBlog>eeg1412/wikimoeNodeJSBlog</a><span> 猛男自用博客系统，基于nodejs，mongodb，nuxt4</span></li><li><a href=https://github.com/kube-rs/controller-rs>kube-rs/controller-rs</a><span> A kubernetes reference controller with actix-web</span></li></ul>
+<ul><li><a href=https://github.com/Cosmian/kms>Cosmian/kms</a><span> A feature-rich, scalable, Key Management System</span></li><li><a href=https://github.com/ReChronoRain/HyperCeiler>ReChronoRain/HyperCeiler</a><span> HyperOS enhancement module - Make HyperOS Great Again!</span></li><li><a href=https://github.com/ibarryyan/golang-tips-100>ibarryyan/golang-tips-100</a><span> You know , for Go and Python tips!</span></li><li><a href=https://github.com/JingMatrix/TEESimulator>JingMatrix/TEESimulator</a><span> Software simulation for Android hardware-backed key pairs with key attestation</span></li><li><a href=https://github.com/actionbook/rust-skills>actionbook/rust-skills</a><span> Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing</span></li></ul>
 
 **你能找到我吗**
 
@@ -47,4 +47,4 @@ Thanks , [Innei](https://github.com/Innei)
 ------------
 
 <p align=center><strong>可爱</strong></p>
-<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！<br>刷新于：12/27/26, 1:15 PM<br>下一次刷新：12/28/26, 1:15 PM</p>
+<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！<br>刷新于：12/28/26, 1:46 PM<br>下一次刷新：12/29/26, 1:46 PM</p>
